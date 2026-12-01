@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="The Alphabet — an interactive 3D editorial study where every character from A to Z stands as a pillar upon the written page."
+    />
+    <meta name="theme-color" content="#080a10" />
+    <title>The Alphabet · An Interactive Study</title>
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <div id="stage" class="stage" aria-hidden="true"></div>
+      <div id="overlay-root" class="overlay-root"></div>
+      <div id="fallback-root" class="fallback-root" hidden></div>
+      <div
+        id="loading-screen"
+        class="loading-screen"
+        role="status"
+        aria-live="polite"
+        aria-label="Opening the page"
+      >
+        <div class="loading-inner">
+          <p class="loading-title">OPENING THE PAGE</p>
+          <div
+            class="loading-track"
+            role="progressbar"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="0"
+          >
+            <div class="loading-bar" id="loading-bar"></div>
+          </div>
+          <p class="loading-detail" id="loading-detail">Preparing typography…</p>
+        </div>
+      </div>
+    </div>
+    <noscript>
+      <main class="fallback-book" aria-label="The Alphabet">
+        <header class="fallback-header">
+          <p class="eyebrow">An interactive study</p>
+          <h1>The Alphabet</h1>
+          <p class="subtitle">
+            A quiet world built letter by letter, where every character stands as a pillar upon the
+            written page.
+          </p>
+        </header>
+        <p class="fallback-notice">
+          JavaScript is disabled. Enable JavaScript to explore the interactive 3D book page.
+        </p>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

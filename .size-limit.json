@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Initial JS (gzipped, excluding font)",
+    "path": "dist/assets/*.js",
+    "limit": "360 kB",
+    "gzip": true
+  },
+  {
+    "name": "Display serif font subset (A–Z)",
+    "path": "src/assets/fonts/*.woff2",
+    "limit": "80 kB",
+    "gzip": false
+  },
+  {
+    "name": "Total page assets (gzipped)",
+    "path": "dist/**/*",
+    "limit": "600 kB",
+    "gzip": true
+  }
+]
